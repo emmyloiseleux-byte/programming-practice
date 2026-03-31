@@ -8,3 +8,7 @@ name = "«Programming practice»"
 [[lean_exe]]
 name = "programming practice"
 root = "Main"
+
+[[require]]
+name = "maze"
+scope = "dwrensha"
