@@ -1,0 +1,10 @@
+name = "programming practice"
+version = "0.1.0"
+defaultTargets = ["programming practice"]
+
+[[lean_lib]]
+name = "«Programming practice»"
+
+[[lean_exe]]
+name = "programming practice"
+root = "Main"
